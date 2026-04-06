@@ -25,3 +25,6 @@
 [submodule "any-tools"]
 	path = any-tools
 	url = git@github.com:tecolicom/actions-use-any-tools.git
+[submodule "node-tools"]
+	path = node-tools
+	url = git@github.com:tecolicom/actions-use-node-tools.git
